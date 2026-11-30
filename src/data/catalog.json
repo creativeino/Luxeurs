@@ -1,0 +1,4643 @@
+{
+  "generatedAt": "2026-11-29T10:00:44.101Z",
+  "products": [
+    {
+      "id": "lx-001",
+      "name": "Aaliya Rawsilk 3PC Formal Dress",
+      "slug": "aaliya-rawsilk-3pc-formal-dress",
+      "price": 9490,
+      "compareAt": 10990,
+      "rating": 4.8,
+      "reviews": 74,
+      "fabric": "Raw Silk",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/aaliya-rawsilk-3pc-formal-dress/1.webp",
+        "/products/aaliya-rawsilk-3pc-formal-dress/2.webp",
+        "/products/aaliya-rawsilk-3pc-formal-dress/3.webp",
+        "/products/aaliya-rawsilk-3pc-formal-dress/4.webp",
+        "/products/aaliya-rawsilk-3pc-formal-dress/5.webp"
+      ],
+      "description": "An occasion piece in raw silk, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-002",
+      "name": "Aatish RawSilk 3PC Fprmal Dress",
+      "slug": "aatish-rawsilk-3pc-fprmal-dress",
+      "price": 9490,
+      "compareAt": null,
+      "rating": 4.4,
+      "reviews": 134,
+      "fabric": "Raw Silk",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        },
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/aatish-rawsilk-3pc-fprmal-dress/1.webp",
+        "/products/aatish-rawsilk-3pc-fprmal-dress/2.webp",
+        "/products/aatish-rawsilk-3pc-fprmal-dress/3.webp",
+        "/products/aatish-rawsilk-3pc-fprmal-dress/4.webp",
+        "/products/aatish-rawsilk-3pc-fprmal-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in raw silk, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-003",
+      "name": "Adora Emb. Lawn 2PC Dress",
+      "slug": "adora-emb-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": null,
+      "rating": 4.7,
+      "reviews": 37,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        },
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/adora-emb-lawn-2pc-dress/1.webp",
+        "/products/adora-emb-lawn-2pc-dress/2.webp",
+        "/products/adora-emb-lawn-2pc-dress/3.webp",
+        "/products/adora-emb-lawn-2pc-dress/4.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-004",
+      "name": "Alvida Dupatta",
+      "slug": "alvida-dupatta",
+      "price": 2990,
+      "compareAt": null,
+      "rating": 4.7,
+      "reviews": 63,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/alvida-dupatta/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": true
+    },
+    {
+      "id": "lx-005",
+      "name": "Arzu RawSilk Formal Dress",
+      "slug": "arzu-rawsilk-formal-dress",
+      "price": 9490,
+      "compareAt": 10490,
+      "rating": 4.8,
+      "reviews": 28,
+      "fabric": "Raw Silk",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        },
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/arzu-rawsilk-formal-dress/1.webp",
+        "/products/arzu-rawsilk-formal-dress/2.webp",
+        "/products/arzu-rawsilk-formal-dress/3.webp",
+        "/products/arzu-rawsilk-formal-dress/4.webp",
+        "/products/arzu-rawsilk-formal-dress/5.webp"
+      ],
+      "description": "An occasion piece in raw silk, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": true
+    },
+    {
+      "id": "lx-006",
+      "name": "Ballerina Embroidered 3PC Lawn Dress",
+      "slug": "ballerina-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 155,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/ballerina-embroidered-3pc-lawn-dress/1.webp",
+        "/products/ballerina-embroidered-3pc-lawn-dress/2.webp",
+        "/products/ballerina-embroidered-3pc-lawn-dress/3.webp",
+        "/products/ballerina-embroidered-3pc-lawn-dress/4.webp",
+        "/products/ballerina-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": true
+    },
+    {
+      "id": "lx-007",
+      "name": "Berry Khaddar Co-ord",
+      "slug": "berry-khaddar-co-ord",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.7,
+      "reviews": 97,
+      "fabric": "Khaddar",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "co-ord-sets",
+        "new-arrivals"
+      ],
+      "images": [
+        "/products/berry-khaddar-co-ord/1.webp",
+        "/products/berry-khaddar-co-ord/2.webp",
+        "/products/berry-khaddar-co-ord/3.webp",
+        "/products/berry-khaddar-co-ord/4.webp",
+        "/products/berry-khaddar-co-ord/5.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": true,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-008",
+      "name": "Black Chiffon Stitched Saree",
+      "slug": "black-chiffon-stitched-saree",
+      "price": 12990,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 49,
+      "fabric": "Chiffon",
+      "pieces": "Saree",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/black-chiffon-stitched-saree/1.webp",
+        "/products/black-chiffon-stitched-saree/2.webp",
+        "/products/black-chiffon-stitched-saree/3.webp",
+        "/products/black-chiffon-stitched-saree/4.webp",
+        "/products/black-chiffon-stitched-saree/5.webp"
+      ],
+      "description": "A pre-stitched saree in soft chiffon, finished with a hand-embroidered pallu. Draped in seconds, remembered for much longer.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-009",
+      "name": "Blair Emb. Lawn 2PC Dress",
+      "slug": "blair-emb-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": 6490,
+      "rating": 4.4,
+      "reviews": 64,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "sale"
+      ],
+      "images": [
+        "/products/blair-emb-lawn-2pc-dress/1.webp",
+        "/products/blair-emb-lawn-2pc-dress/2.webp",
+        "/products/blair-emb-lawn-2pc-dress/3.webp",
+        "/products/blair-emb-lawn-2pc-dress/4.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-010",
+      "name": "Blue Stole",
+      "slug": "blue-stole",
+      "price": 2490,
+      "compareAt": null,
+      "rating": 4.4,
+      "reviews": 38,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        },
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/blue-stole/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-011",
+      "name": "Bonita Lawn Embroidered 2PC Dress",
+      "slug": "bonita-lawn-embroidered-2pc-dress",
+      "price": 5490,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 137,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/bonita-lawn-embroidered-2pc-dress/1.webp",
+        "/products/bonita-lawn-embroidered-2pc-dress/2.webp",
+        "/products/bonita-lawn-embroidered-2pc-dress/3.webp",
+        "/products/bonita-lawn-embroidered-2pc-dress/4.webp",
+        "/products/bonita-lawn-embroidered-2pc-dress/5.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-012",
+      "name": "Brown Petal Handbag",
+      "slug": "brown-petal-handbag",
+      "price": 3990,
+      "compareAt": null,
+      "rating": 4.7,
+      "reviews": 113,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "handbags"
+      ],
+      "images": [
+        "/products/brown-petal-handbag/1.webp",
+        "/products/brown-petal-handbag/2.webp",
+        "/products/brown-petal-handbag/3.webp",
+        "/products/brown-petal-handbag/4.webp"
+      ],
+      "description": "A structured everyday companion, cut from textured canvas and finished with our signature hardware. Roomy enough for the day, refined enough for the evening.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": true
+    },
+    {
+      "id": "lx-013",
+      "name": "Bubbles Emb. Lawn 2PC",
+      "slug": "bubbles-emb-lawn-2pc",
+      "price": 5490,
+      "compareAt": 6990,
+      "rating": 4.9,
+      "reviews": 111,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "sale"
+      ],
+      "images": [
+        "/products/bubbles-emb-lawn-2pc/1.webp",
+        "/products/bubbles-emb-lawn-2pc/2.webp",
+        "/products/bubbles-emb-lawn-2pc/3.webp",
+        "/products/bubbles-emb-lawn-2pc/4.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-014",
+      "name": "Burgundy Stole",
+      "slug": "burgundy-stole",
+      "price": 2490,
+      "compareAt": null,
+      "rating": 4.6,
+      "reviews": 130,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        },
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/burgundy-stole/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-015",
+      "name": "Buttercup Schiffli 3PC Lawn Dress",
+      "slug": "buttercup-schiffli-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 63,
+      "fabric": "Schiffli Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/buttercup-schiffli-3pc-lawn-dress/1.webp",
+        "/products/buttercup-schiffli-3pc-lawn-dress/2.webp",
+        "/products/buttercup-schiffli-3pc-lawn-dress/3.webp",
+        "/products/buttercup-schiffli-3pc-lawn-dress/4.webp",
+        "/products/buttercup-schiffli-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in schiffli lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-016",
+      "name": "Candy Stole",
+      "slug": "candy-stole",
+      "price": 2490,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 81,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/candy-stole/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-017",
+      "name": "Chandni Stitched Formal Chiffon Dress",
+      "slug": "chandni-stitched-formal-chiffon-dress",
+      "price": 9490,
+      "compareAt": 10490,
+      "rating": 4.8,
+      "reviews": 158,
+      "fabric": "Chiffon",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        },
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/chandni-stitched-formal-chiffon-dress/1.webp",
+        "/products/chandni-stitched-formal-chiffon-dress/2.webp",
+        "/products/chandni-stitched-formal-chiffon-dress/3.webp",
+        "/products/chandni-stitched-formal-chiffon-dress/4.webp",
+        "/products/chandni-stitched-formal-chiffon-dress/5.webp"
+      ],
+      "description": "An occasion piece in chiffon, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-018",
+      "name": "Charcoal Stole",
+      "slug": "charcoal-stole",
+      "price": 2490,
+      "compareAt": null,
+      "rating": 4.7,
+      "reviews": 121,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/charcoal-stole/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-019",
+      "name": "Cherry Emb. Lawn 2PC Dress",
+      "slug": "cherry-emb-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 39,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/cherry-emb-lawn-2pc-dress/1.webp",
+        "/products/cherry-emb-lawn-2pc-dress/2.webp",
+        "/products/cherry-emb-lawn-2pc-dress/3.webp",
+        "/products/cherry-emb-lawn-2pc-dress/4.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-020",
+      "name": "Chocolate Khaddar 3PC",
+      "slug": "chocolate-khaddar-3pc",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 175,
+      "fabric": "Khaddar",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/chocolate-khaddar-3pc/1.webp",
+        "/products/chocolate-khaddar-3pc/2.webp",
+        "/products/chocolate-khaddar-3pc/3.webp",
+        "/products/chocolate-khaddar-3pc/4.webp",
+        "/products/chocolate-khaddar-3pc/5.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-021",
+      "name": "Cinnamon Embroidered 3PC Lawn Dress",
+      "slug": "cinnamon-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": 7990,
+      "rating": 4.6,
+      "reviews": 26,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        },
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/cinnamon-embroidered-3pc-lawn-dress/1.webp",
+        "/products/cinnamon-embroidered-3pc-lawn-dress/2.webp",
+        "/products/cinnamon-embroidered-3pc-lawn-dress/3.webp",
+        "/products/cinnamon-embroidered-3pc-lawn-dress/4.webp",
+        "/products/cinnamon-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": true,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-022",
+      "name": "Coconut Emb. Lawn 2PC dress",
+      "slug": "coconut-emb-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": 6990,
+      "rating": 4.5,
+      "reviews": 171,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "sale"
+      ],
+      "images": [
+        "/products/coconut-emb-lawn-2pc-dress/1.webp",
+        "/products/coconut-emb-lawn-2pc-dress/2.webp",
+        "/products/coconut-emb-lawn-2pc-dress/3.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": true,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-023",
+      "name": "Dahlia Embroidered 3PC Lawn Dress",
+      "slug": "dahlia-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.4,
+      "reviews": 50,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc",
+        "new-arrivals"
+      ],
+      "images": [
+        "/products/dahlia-embroidered-3pc-lawn-dress/1.webp",
+        "/products/dahlia-embroidered-3pc-lawn-dress/2.webp",
+        "/products/dahlia-embroidered-3pc-lawn-dress/3.webp",
+        "/products/dahlia-embroidered-3pc-lawn-dress/4.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": true,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-024",
+      "name": "Daisy Stole",
+      "slug": "daisy-stole",
+      "price": 2490,
+      "compareAt": null,
+      "rating": 4.6,
+      "reviews": 94,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/daisy-stole/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-025",
+      "name": "Daphne Schiffli 3PC Lawn Dress",
+      "slug": "daphne-schiffli-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": 8490,
+      "rating": 4.7,
+      "reviews": 173,
+      "fabric": "Schiffli Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc",
+        "new-arrivals",
+        "sale"
+      ],
+      "images": [
+        "/products/daphne-schiffli-3pc-lawn-dress/1.webp",
+        "/products/daphne-schiffli-3pc-lawn-dress/2.webp",
+        "/products/daphne-schiffli-3pc-lawn-dress/3.webp",
+        "/products/daphne-schiffli-3pc-lawn-dress/4.webp",
+        "/products/daphne-schiffli-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in schiffli lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": true,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-026",
+      "name": "Daydream Embroidered 3PC Lawn Dress",
+      "slug": "daydream-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.6,
+      "reviews": 68,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        },
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc",
+        "new-arrivals"
+      ],
+      "images": [
+        "/products/daydream-embroidered-3pc-lawn-dress/1.webp",
+        "/products/daydream-embroidered-3pc-lawn-dress/2.webp",
+        "/products/daydream-embroidered-3pc-lawn-dress/3.webp",
+        "/products/daydream-embroidered-3pc-lawn-dress/4.webp",
+        "/products/daydream-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": true,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-027",
+      "name": "Dia Khaddar 3PC",
+      "slug": "dia-khaddar-3pc",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 79,
+      "fabric": "Khaddar",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/dia-khaddar-3pc/1.webp",
+        "/products/dia-khaddar-3pc/2.webp",
+        "/products/dia-khaddar-3pc/3.webp",
+        "/products/dia-khaddar-3pc/4.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-028",
+      "name": "Dried Rose Embroidered 2pc Dress",
+      "slug": "dried-rose-embroidered-2pc-dress",
+      "price": 5490,
+      "compareAt": 6990,
+      "rating": 4.9,
+      "reviews": 167,
+      "fabric": "Premium Fabric",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "sale"
+      ],
+      "images": [
+        "/products/dried-rose-embroidered-2pc-dress/1.webp",
+        "/products/dried-rose-embroidered-2pc-dress/2.webp",
+        "/products/dried-rose-embroidered-2pc-dress/3.webp",
+        "/products/dried-rose-embroidered-2pc-dress/4.webp"
+      ],
+      "description": "An embroidered 2 piece in premium fabric, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": true,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-029",
+      "name": "Eclipse Embroidered 3PC Lawn Dress",
+      "slug": "eclipse-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": 7990,
+      "rating": 4.8,
+      "reviews": 164,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc",
+        "new-arrivals",
+        "sale"
+      ],
+      "images": [
+        "/products/eclipse-embroidered-3pc-lawn-dress/1.webp",
+        "/products/eclipse-embroidered-3pc-lawn-dress/2.webp",
+        "/products/eclipse-embroidered-3pc-lawn-dress/3.webp",
+        "/products/eclipse-embroidered-3pc-lawn-dress/4.webp",
+        "/products/eclipse-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": true,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-030",
+      "name": "Elecia Khaddar 3PC",
+      "slug": "elecia-khaddar-3pc",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 48,
+      "fabric": "Khaddar",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/elecia-khaddar-3pc/1.webp",
+        "/products/elecia-khaddar-3pc/2.webp",
+        "/products/elecia-khaddar-3pc/3.webp",
+        "/products/elecia-khaddar-3pc/4.webp",
+        "/products/elecia-khaddar-3pc/5.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-031",
+      "name": "Ella Embroidered 3PC Lawn Dress",
+      "slug": "ella-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 175,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/ella-embroidered-3pc-lawn-dress/1.webp",
+        "/products/ella-embroidered-3pc-lawn-dress/2.webp",
+        "/products/ella-embroidered-3pc-lawn-dress/3.webp",
+        "/products/ella-embroidered-3pc-lawn-dress/4.webp",
+        "/products/ella-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-032",
+      "name": "Ethereal Embroidered 3PC Lawn Dress",
+      "slug": "ethereal-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 65,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/ethereal-embroidered-3pc-lawn-dress/1.webp",
+        "/products/ethereal-embroidered-3pc-lawn-dress/2.webp",
+        "/products/ethereal-embroidered-3pc-lawn-dress/3.webp",
+        "/products/ethereal-embroidered-3pc-lawn-dress/4.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-033",
+      "name": "Feather Embroidered Lawn 2PC Dress",
+      "slug": "feather-embroidered-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": 6490,
+      "rating": 4.9,
+      "reviews": 25,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "sale"
+      ],
+      "images": [
+        "/products/feather-embroidered-lawn-2pc-dress/1.webp",
+        "/products/feather-embroidered-lawn-2pc-dress/2.webp",
+        "/products/feather-embroidered-lawn-2pc-dress/3.webp",
+        "/products/feather-embroidered-lawn-2pc-dress/4.webp",
+        "/products/feather-embroidered-lawn-2pc-dress/5.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-034",
+      "name": "Fia Khaddar 3PC",
+      "slug": "fia-khaddar-3pc",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 177,
+      "fabric": "Khaddar",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/fia-khaddar-3pc/1.webp",
+        "/products/fia-khaddar-3pc/2.webp",
+        "/products/fia-khaddar-3pc/3.webp",
+        "/products/fia-khaddar-3pc/4.webp",
+        "/products/fia-khaddar-3pc/5.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-035",
+      "name": "Fiona Embroidered 3PC Lawn Dress",
+      "slug": "fiona-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 108,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/fiona-embroidered-3pc-lawn-dress/1.webp",
+        "/products/fiona-embroidered-3pc-lawn-dress/2.webp",
+        "/products/fiona-embroidered-3pc-lawn-dress/3.webp",
+        "/products/fiona-embroidered-3pc-lawn-dress/4.webp",
+        "/products/fiona-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": true
+    },
+    {
+      "id": "lx-036",
+      "name": "Flora Stole",
+      "slug": "flora-stole",
+      "price": 2490,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 68,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        },
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/flora-stole/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-037",
+      "name": "Floral Tote Bag",
+      "slug": "floral-tote-bag",
+      "price": 3990,
+      "compareAt": 5490,
+      "rating": 4.6,
+      "reviews": 18,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        }
+      ],
+      "collections": [
+        "handbags",
+        "sale"
+      ],
+      "images": [
+        "/products/floral-tote-bag/1.webp",
+        "/products/floral-tote-bag/2.webp",
+        "/products/floral-tote-bag/3.webp",
+        "/products/floral-tote-bag/4.webp"
+      ],
+      "description": "A structured everyday companion, cut from textured canvas and finished with our signature hardware. Roomy enough for the day, refined enough for the evening.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-038",
+      "name": "Frostelle Lawn Embroidered 2PC",
+      "slug": "frostelle-lawn-embroidered-2pc",
+      "price": 5490,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 144,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/frostelle-lawn-embroidered-2pc/1.webp",
+        "/products/frostelle-lawn-embroidered-2pc/2.webp",
+        "/products/frostelle-lawn-embroidered-2pc/3.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-039",
+      "name": "Gul-e-Lala kaftaan",
+      "slug": "gul-e-lala-kaftaan",
+      "price": 8490,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 48,
+      "fabric": "Premium Fabric",
+      "pieces": "1 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "kaftaan",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/gul-e-lala-kaftaan/1.webp",
+        "/products/gul-e-lala-kaftaan/2.webp",
+        "/products/gul-e-lala-kaftaan/3.webp",
+        "/products/gul-e-lala-kaftaan/4.webp",
+        "/products/gul-e-lala-kaftaan/5.webp"
+      ],
+      "description": "A fluid, floor-skimming kaftan in premium fabric with delicate thread work along the neckline. Designed to move with you — equal parts ease and occasion.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": true
+    },
+    {
+      "id": "lx-040",
+      "name": "Gulnaar Embroidered 2PC",
+      "slug": "gulnaar-embroidered-2pc",
+      "price": 5490,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 29,
+      "fabric": "Premium Fabric",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/gulnaar-embroidered-2pc/1.webp",
+        "/products/gulnaar-embroidered-2pc/2.webp",
+        "/products/gulnaar-embroidered-2pc/3.webp"
+      ],
+      "description": "An embroidered 2 piece in premium fabric, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-041",
+      "name": "Hannah Embroidered Lawn 3PC Dress",
+      "slug": "hannah-embroidered-lawn-3pc-dress",
+      "price": 6990,
+      "compareAt": 7990,
+      "rating": 4.5,
+      "reviews": 157,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        },
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/hannah-embroidered-lawn-3pc-dress/1.webp",
+        "/products/hannah-embroidered-lawn-3pc-dress/2.webp",
+        "/products/hannah-embroidered-lawn-3pc-dress/3.webp",
+        "/products/hannah-embroidered-lawn-3pc-dress/4.webp",
+        "/products/hannah-embroidered-lawn-3pc-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-042",
+      "name": "Highness Embroidered 3PC Lawn Dress",
+      "slug": "highness-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.4,
+      "reviews": 50,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        },
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/highness-embroidered-3pc-lawn-dress/1.webp",
+        "/products/highness-embroidered-3pc-lawn-dress/2.webp",
+        "/products/highness-embroidered-3pc-lawn-dress/3.webp",
+        "/products/highness-embroidered-3pc-lawn-dress/4.webp",
+        "/products/highness-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-043",
+      "name": "Ice blue Stitched Chiffon Saree",
+      "slug": "ice-blue-stitched-chiffon-saree",
+      "price": 12990,
+      "compareAt": null,
+      "rating": 4.4,
+      "reviews": 64,
+      "fabric": "Chiffon",
+      "pieces": "Saree",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/ice-blue-stitched-chiffon-saree/1.webp"
+      ],
+      "description": "A pre-stitched saree in soft chiffon, finished with a hand-embroidered pallu. Draped in seconds, remembered for much longer.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-044",
+      "name": "Isabelle Embroidered 3PC Lawn Dress",
+      "slug": "isabelle-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 64,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/isabelle-embroidered-3pc-lawn-dress/1.webp",
+        "/products/isabelle-embroidered-3pc-lawn-dress/2.webp",
+        "/products/isabelle-embroidered-3pc-lawn-dress/3.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-045",
+      "name": "Jahan Aara Raw Silk Formal Stitched Dress",
+      "slug": "jahan-aara-raw-silk-formal-stitched-dress",
+      "price": 9490,
+      "compareAt": 10490,
+      "rating": 4.8,
+      "reviews": 102,
+      "fabric": "Raw Silk",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        },
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/jahan-aara-raw-silk-formal-stitched-dress/1.webp",
+        "/products/jahan-aara-raw-silk-formal-stitched-dress/2.webp",
+        "/products/jahan-aara-raw-silk-formal-stitched-dress/3.webp",
+        "/products/jahan-aara-raw-silk-formal-stitched-dress/4.webp",
+        "/products/jahan-aara-raw-silk-formal-stitched-dress/5.webp"
+      ],
+      "description": "An occasion piece in raw silk, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-046",
+      "name": "Janaan Kaftaan",
+      "slug": "janaan-kaftaan",
+      "price": 8490,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 134,
+      "fabric": "Premium Fabric",
+      "pieces": "1 Piece",
+      "colors": [
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        },
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "kaftaan",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/janaan-kaftaan/1.webp",
+        "/products/janaan-kaftaan/2.webp",
+        "/products/janaan-kaftaan/3.webp",
+        "/products/janaan-kaftaan/4.webp"
+      ],
+      "description": "A fluid, floor-skimming kaftan in premium fabric with delicate thread work along the neckline. Designed to move with you — equal parts ease and occasion.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": true,
+      "lowStock": true
+    },
+    {
+      "id": "lx-047",
+      "name": "Khudi Dupatta",
+      "slug": "khudi-dupatta",
+      "price": 2990,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 65,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/khudi-dupatta/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": true
+    },
+    {
+      "id": "lx-048",
+      "name": "Kitty Embroidered 2pc Dress",
+      "slug": "kitty-embroidered-2pc-dress",
+      "price": 5490,
+      "compareAt": 6490,
+      "rating": 4.4,
+      "reviews": 96,
+      "fabric": "Premium Fabric",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "sale"
+      ],
+      "images": [
+        "/products/kitty-embroidered-2pc-dress/1.webp",
+        "/products/kitty-embroidered-2pc-dress/2.webp",
+        "/products/kitty-embroidered-2pc-dress/3.webp"
+      ],
+      "description": "An embroidered 2 piece in premium fabric, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": true,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-049",
+      "name": "Lalazar RawSilk Formal Dress",
+      "slug": "lalazar-rawsilk-formal-dress",
+      "price": 9490,
+      "compareAt": 10990,
+      "rating": 4.5,
+      "reviews": 71,
+      "fabric": "Raw Silk",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/lalazar-rawsilk-formal-dress/1.webp",
+        "/products/lalazar-rawsilk-formal-dress/2.webp",
+        "/products/lalazar-rawsilk-formal-dress/3.webp",
+        "/products/lalazar-rawsilk-formal-dress/4.webp",
+        "/products/lalazar-rawsilk-formal-dress/5.webp"
+      ],
+      "description": "An occasion piece in raw silk, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-050",
+      "name": "Lenora Embroidered 2PC",
+      "slug": "lenora-embroidered-2pc",
+      "price": 5490,
+      "compareAt": 6490,
+      "rating": 4.4,
+      "reviews": 100,
+      "fabric": "Premium Fabric",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "sale"
+      ],
+      "images": [
+        "/products/lenora-embroidered-2pc/1.webp",
+        "/products/lenora-embroidered-2pc/2.webp",
+        "/products/lenora-embroidered-2pc/3.webp"
+      ],
+      "description": "An embroidered 2 piece in premium fabric, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": true,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-051",
+      "name": "Leopard Stole",
+      "slug": "leopard-stole",
+      "price": 2490,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 37,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        },
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/leopard-stole/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": true
+    },
+    {
+      "id": "lx-052",
+      "name": "Lira Khaddar 3PC",
+      "slug": "lira-khaddar-3pc",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.7,
+      "reviews": 31,
+      "fabric": "Khaddar",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/lira-khaddar-3pc/1.webp",
+        "/products/lira-khaddar-3pc/2.webp",
+        "/products/lira-khaddar-3pc/3.webp",
+        "/products/lira-khaddar-3pc/4.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-053",
+      "name": "Lovebird Embroidered 3PC Lawn Dress",
+      "slug": "lovebird-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": 7990,
+      "rating": 4.8,
+      "reviews": 160,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/lovebird-embroidered-3pc-lawn-dress/1.webp",
+        "/products/lovebird-embroidered-3pc-lawn-dress/2.webp",
+        "/products/lovebird-embroidered-3pc-lawn-dress/3.webp",
+        "/products/lovebird-embroidered-3pc-lawn-dress/4.webp",
+        "/products/lovebird-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-054",
+      "name": "Lyon Khaddar Co-ord",
+      "slug": "lyon-khaddar-co-ord",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 43,
+      "fabric": "Khaddar",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "co-ord-sets",
+        "new-arrivals"
+      ],
+      "images": [
+        "/products/lyon-khaddar-co-ord/1.webp",
+        "/products/lyon-khaddar-co-ord/2.webp",
+        "/products/lyon-khaddar-co-ord/3.webp",
+        "/products/lyon-khaddar-co-ord/4.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": true,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-055",
+      "name": "Lyra Printed Raw Silk Kaftan",
+      "slug": "lyra-printed-raw-silk-kaftan",
+      "price": 8490,
+      "compareAt": null,
+      "rating": 4.6,
+      "reviews": 164,
+      "fabric": "Raw Silk",
+      "pieces": "1 Piece",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "kaftaan",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/lyra-printed-raw-silk-kaftan/1.webp",
+        "/products/lyra-printed-raw-silk-kaftan/2.webp",
+        "/products/lyra-printed-raw-silk-kaftan/3.webp",
+        "/products/lyra-printed-raw-silk-kaftan/4.webp"
+      ],
+      "description": "A fluid, floor-skimming kaftan in raw silk with delicate thread work along the neckline. Designed to move with you — equal parts ease and occasion.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-056",
+      "name": "Margarita Emb. Lawn 2PC Dress",
+      "slug": "margarita-emb-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": null,
+      "rating": 4.6,
+      "reviews": 36,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/margarita-emb-lawn-2pc-dress/1.webp",
+        "/products/margarita-emb-lawn-2pc-dress/2.webp",
+        "/products/margarita-emb-lawn-2pc-dress/3.webp",
+        "/products/margarita-emb-lawn-2pc-dress/4.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-057",
+      "name": "Maroon Chiffon Stitched Formal 3PC",
+      "slug": "maroon-chiffon-stitched-formal-3pc",
+      "price": 9490,
+      "compareAt": 10490,
+      "rating": 4.6,
+      "reviews": 112,
+      "fabric": "Chiffon",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/maroon-chiffon-stitched-formal-3pc/1.webp"
+      ],
+      "description": "An occasion piece in chiffon, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-058",
+      "name": "Maroon Chiffon Stitched Saree",
+      "slug": "maroon-chiffon-stitched-saree",
+      "price": 12990,
+      "compareAt": null,
+      "rating": 4.4,
+      "reviews": 64,
+      "fabric": "Chiffon",
+      "pieces": "Saree",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/maroon-chiffon-stitched-saree/1.webp",
+        "/products/maroon-chiffon-stitched-saree/2.webp",
+        "/products/maroon-chiffon-stitched-saree/3.webp",
+        "/products/maroon-chiffon-stitched-saree/4.webp",
+        "/products/maroon-chiffon-stitched-saree/5.webp"
+      ],
+      "description": "A pre-stitched saree in soft chiffon, finished with a hand-embroidered pallu. Draped in seconds, remembered for much longer.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-059",
+      "name": "Maya Chiffon Formal Stitched Dress",
+      "slug": "maya-chiffon-formal-stitched-dress",
+      "price": 9490,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 143,
+      "fabric": "Chiffon",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/maya-chiffon-formal-stitched-dress/1.webp",
+        "/products/maya-chiffon-formal-stitched-dress/2.webp",
+        "/products/maya-chiffon-formal-stitched-dress/3.webp",
+        "/products/maya-chiffon-formal-stitched-dress/4.webp",
+        "/products/maya-chiffon-formal-stitched-dress/5.webp"
+      ],
+      "description": "An occasion piece in chiffon, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-060",
+      "name": "Meadow Embroidered 3PC Lawn Dress",
+      "slug": "meadow-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.4,
+      "reviews": 72,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/meadow-embroidered-3pc-lawn-dress/1.webp",
+        "/products/meadow-embroidered-3pc-lawn-dress/2.webp",
+        "/products/meadow-embroidered-3pc-lawn-dress/3.webp",
+        "/products/meadow-embroidered-3pc-lawn-dress/4.webp",
+        "/products/meadow-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-061",
+      "name": "Mi Raqsam RawSilk 3PC Formal Dress",
+      "slug": "mi-raqsam-rawsilk-3pc-formal-dress",
+      "price": 9490,
+      "compareAt": 10990,
+      "rating": 4.5,
+      "reviews": 33,
+      "fabric": "Raw Silk",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/mi-raqsam-rawsilk-3pc-formal-dress/1.webp",
+        "/products/mi-raqsam-rawsilk-3pc-formal-dress/2.webp",
+        "/products/mi-raqsam-rawsilk-3pc-formal-dress/3.webp",
+        "/products/mi-raqsam-rawsilk-3pc-formal-dress/4.webp",
+        "/products/mi-raqsam-rawsilk-3pc-formal-dress/5.webp"
+      ],
+      "description": "An occasion piece in raw silk, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-062",
+      "name": "Mist Embroidered 3PC Lawn Dress",
+      "slug": "mist-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 174,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/mist-embroidered-3pc-lawn-dress/1.webp",
+        "/products/mist-embroidered-3pc-lawn-dress/2.webp",
+        "/products/mist-embroidered-3pc-lawn-dress/3.webp",
+        "/products/mist-embroidered-3pc-lawn-dress/4.webp",
+        "/products/mist-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-063",
+      "name": "Moon Embroidered 3PC Lawn Dress",
+      "slug": "moon-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 138,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/moon-embroidered-3pc-lawn-dress/1.webp",
+        "/products/moon-embroidered-3pc-lawn-dress/2.webp",
+        "/products/moon-embroidered-3pc-lawn-dress/3.webp",
+        "/products/moon-embroidered-3pc-lawn-dress/4.webp",
+        "/products/moon-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": true,
+      "lowStock": false
+    },
+    {
+      "id": "lx-064",
+      "name": "Moonlight Printed Raw Silk Kaftan",
+      "slug": "moonlight-printed-raw-silk-kaftan",
+      "price": 8490,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 93,
+      "fabric": "Raw Silk",
+      "pieces": "1 Piece",
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "kaftaan",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/moonlight-printed-raw-silk-kaftan/1.webp",
+        "/products/moonlight-printed-raw-silk-kaftan/2.webp",
+        "/products/moonlight-printed-raw-silk-kaftan/3.webp"
+      ],
+      "description": "A fluid, floor-skimming kaftan in raw silk with delicate thread work along the neckline. Designed to move with you — equal parts ease and occasion.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-065",
+      "name": "Mosaic Emb. Lawn 2PC",
+      "slug": "mosaic-emb-lawn-2pc",
+      "price": 5490,
+      "compareAt": 6490,
+      "rating": 4.8,
+      "reviews": 44,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "sale"
+      ],
+      "images": [
+        "/products/mosaic-emb-lawn-2pc/1.webp",
+        "/products/mosaic-emb-lawn-2pc/2.webp",
+        "/products/mosaic-emb-lawn-2pc/3.webp",
+        "/products/mosaic-emb-lawn-2pc/4.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": true
+    },
+    {
+      "id": "lx-066",
+      "name": "Nina Emb. Lawn 2PC Dress",
+      "slug": "nina-emb-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 18,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/nina-emb-lawn-2pc-dress/1.webp",
+        "/products/nina-emb-lawn-2pc-dress/2.webp",
+        "/products/nina-emb-lawn-2pc-dress/3.webp",
+        "/products/nina-emb-lawn-2pc-dress/4.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-067",
+      "name": "Nora Embroidered 3PC Lawn Dress",
+      "slug": "nora-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.7,
+      "reviews": 155,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/nora-embroidered-3pc-lawn-dress/1.webp",
+        "/products/nora-embroidered-3pc-lawn-dress/2.webp",
+        "/products/nora-embroidered-3pc-lawn-dress/3.webp",
+        "/products/nora-embroidered-3pc-lawn-dress/4.webp",
+        "/products/nora-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": true
+    },
+    {
+      "id": "lx-068",
+      "name": "Oasis Printed Raw Silk Kaftan",
+      "slug": "oasis-printed-raw-silk-kaftan",
+      "price": 8490,
+      "compareAt": null,
+      "rating": 4.7,
+      "reviews": 83,
+      "fabric": "Raw Silk",
+      "pieces": "1 Piece",
+      "colors": [
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        },
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "kaftaan",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/oasis-printed-raw-silk-kaftan/1.webp",
+        "/products/oasis-printed-raw-silk-kaftan/2.webp",
+        "/products/oasis-printed-raw-silk-kaftan/3.webp"
+      ],
+      "description": "A fluid, floor-skimming kaftan in raw silk with delicate thread work along the neckline. Designed to move with you — equal parts ease and occasion.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-069",
+      "name": "Ophelia Embroidered 3PC Lawn Dress",
+      "slug": "ophelia-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": 7990,
+      "rating": 4.9,
+      "reviews": 165,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        },
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/ophelia-embroidered-3pc-lawn-dress/1.webp",
+        "/products/ophelia-embroidered-3pc-lawn-dress/2.webp",
+        "/products/ophelia-embroidered-3pc-lawn-dress/3.webp",
+        "/products/ophelia-embroidered-3pc-lawn-dress/4.webp",
+        "/products/ophelia-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-070",
+      "name": "Panther Khaddar Co-ord",
+      "slug": "panther-khaddar-co-ord",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 121,
+      "fabric": "Khaddar",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/panther-khaddar-co-ord/1.webp",
+        "/products/panther-khaddar-co-ord/2.webp",
+        "/products/panther-khaddar-co-ord/3.webp",
+        "/products/panther-khaddar-co-ord/4.webp",
+        "/products/panther-khaddar-co-ord/5.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-071",
+      "name": "Pink Petal Handbag",
+      "slug": "pink-petal-handbag",
+      "price": 3990,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 113,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "handbags"
+      ],
+      "images": [
+        "/products/pink-petal-handbag/1.webp",
+        "/products/pink-petal-handbag/2.webp",
+        "/products/pink-petal-handbag/3.webp",
+        "/products/pink-petal-handbag/4.webp"
+      ],
+      "description": "A structured everyday companion, cut from textured canvas and finished with our signature hardware. Roomy enough for the day, refined enough for the evening.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-072",
+      "name": "Raven Embroidered Lawn 2PC Dress",
+      "slug": "raven-embroidered-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": 6490,
+      "rating": 4.6,
+      "reviews": 140,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "sale"
+      ],
+      "images": [
+        "/products/raven-embroidered-lawn-2pc-dress/1.webp",
+        "/products/raven-embroidered-lawn-2pc-dress/2.webp",
+        "/products/raven-embroidered-lawn-2pc-dress/3.webp",
+        "/products/raven-embroidered-lawn-2pc-dress/4.webp",
+        "/products/raven-embroidered-lawn-2pc-dress/5.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": true,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-073",
+      "name": "Reve Emb. Lawn 2PC Dress",
+      "slug": "reve-emb-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": 6990,
+      "rating": 4.8,
+      "reviews": 94,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "sale"
+      ],
+      "images": [
+        "/products/reve-emb-lawn-2pc-dress/1.webp",
+        "/products/reve-emb-lawn-2pc-dress/2.webp",
+        "/products/reve-emb-lawn-2pc-dress/3.webp",
+        "/products/reve-emb-lawn-2pc-dress/4.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-074",
+      "name": "Rivaj Stitched 3PC Formal Dress",
+      "slug": "rivaj-stitched-3pc-formal-dress",
+      "price": 9490,
+      "compareAt": null,
+      "rating": 4.4,
+      "reviews": 42,
+      "fabric": "Premium Fabric",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/rivaj-stitched-3pc-formal-dress/1.webp",
+        "/products/rivaj-stitched-3pc-formal-dress/2.webp",
+        "/products/rivaj-stitched-3pc-formal-dress/3.webp",
+        "/products/rivaj-stitched-3pc-formal-dress/4.webp"
+      ],
+      "description": "An occasion piece in premium fabric, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-075",
+      "name": "Robin Embroidered 3PC Lawn Dress",
+      "slug": "robin-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 129,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/robin-embroidered-3pc-lawn-dress/1.webp",
+        "/products/robin-embroidered-3pc-lawn-dress/2.webp",
+        "/products/robin-embroidered-3pc-lawn-dress/3.webp",
+        "/products/robin-embroidered-3pc-lawn-dress/4.webp",
+        "/products/robin-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-076",
+      "name": "Rosey Khaddar Co-ord",
+      "slug": "rosey-khaddar-co-ord",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 45,
+      "fabric": "Khaddar",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "co-ord-sets",
+        "new-arrivals"
+      ],
+      "images": [
+        "/products/rosey-khaddar-co-ord/1.webp",
+        "/products/rosey-khaddar-co-ord/2.webp",
+        "/products/rosey-khaddar-co-ord/3.webp",
+        "/products/rosey-khaddar-co-ord/4.webp",
+        "/products/rosey-khaddar-co-ord/5.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": true,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-077",
+      "name": "Sabrina Khaddar Co-ord",
+      "slug": "sabrina-khaddar-co-ord",
+      "price": 5990,
+      "compareAt": 6990,
+      "rating": 4.7,
+      "reviews": 25,
+      "fabric": "Khaddar",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "co-ord-sets",
+        "new-arrivals",
+        "sale"
+      ],
+      "images": [
+        "/products/sabrina-khaddar-co-ord/1.webp",
+        "/products/sabrina-khaddar-co-ord/2.webp",
+        "/products/sabrina-khaddar-co-ord/3.webp",
+        "/products/sabrina-khaddar-co-ord/4.webp",
+        "/products/sabrina-khaddar-co-ord/5.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": true,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-078",
+      "name": "Safari Stole",
+      "slug": "safari-stole",
+      "price": 2490,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 140,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/safari-stole/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-079",
+      "name": "Saffron Printed Raw Silk Kaftan",
+      "slug": "saffron-printed-raw-silk-kaftan",
+      "price": 8490,
+      "compareAt": null,
+      "rating": 4.7,
+      "reviews": 139,
+      "fabric": "Raw Silk",
+      "pieces": "1 Piece",
+      "colors": [
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "kaftaan",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/saffron-printed-raw-silk-kaftan/1.webp",
+        "/products/saffron-printed-raw-silk-kaftan/2.webp",
+        "/products/saffron-printed-raw-silk-kaftan/3.webp"
+      ],
+      "description": "A fluid, floor-skimming kaftan in raw silk with delicate thread work along the neckline. Designed to move with you — equal parts ease and occasion.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-080",
+      "name": "Sea Green Petal Handbag",
+      "slug": "sea-green-petal-handbag",
+      "price": 3990,
+      "compareAt": null,
+      "rating": 4.4,
+      "reviews": 32,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        }
+      ],
+      "collections": [
+        "handbags"
+      ],
+      "images": [
+        "/products/sea-green-petal-handbag/1.webp",
+        "/products/sea-green-petal-handbag/2.webp",
+        "/products/sea-green-petal-handbag/3.webp",
+        "/products/sea-green-petal-handbag/4.webp"
+      ],
+      "description": "A structured everyday companion, cut from textured canvas and finished with our signature hardware. Roomy enough for the day, refined enough for the evening.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-081",
+      "name": "Selene Printed Raw Silk Kaftan",
+      "slug": "selene-printed-raw-silk-kaftan",
+      "price": 8490,
+      "compareAt": 9490,
+      "rating": 4.8,
+      "reviews": 106,
+      "fabric": "Raw Silk",
+      "pieces": "1 Piece",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "kaftaan",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/selene-printed-raw-silk-kaftan/1.webp",
+        "/products/selene-printed-raw-silk-kaftan/2.webp",
+        "/products/selene-printed-raw-silk-kaftan/3.webp"
+      ],
+      "description": "A fluid, floor-skimming kaftan in raw silk with delicate thread work along the neckline. Designed to move with you — equal parts ease and occasion.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-082",
+      "name": "Señorita Khaddar Co-ord",
+      "slug": "senorita-khaddar-co-ord",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 96,
+      "fabric": "Khaddar",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "co-ord-sets",
+        "new-arrivals"
+      ],
+      "images": [
+        "/products/senorita-khaddar-co-ord/1.webp",
+        "/products/senorita-khaddar-co-ord/2.webp",
+        "/products/senorita-khaddar-co-ord/3.webp",
+        "/products/senorita-khaddar-co-ord/4.webp",
+        "/products/senorita-khaddar-co-ord/5.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": true,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-083",
+      "name": "Serafina Khaddar Co-ord",
+      "slug": "serafina-khaddar-co-ord",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 96,
+      "fabric": "Khaddar",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "co-ord-sets",
+        "new-arrivals"
+      ],
+      "images": [
+        "/products/serafina-khaddar-co-ord/1.webp",
+        "/products/serafina-khaddar-co-ord/2.webp",
+        "/products/serafina-khaddar-co-ord/3.webp",
+        "/products/serafina-khaddar-co-ord/4.webp",
+        "/products/serafina-khaddar-co-ord/5.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": true,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-084",
+      "name": "Serafina Printed Raw Silk Kaftan",
+      "slug": "serafina-printed-raw-silk-kaftan",
+      "price": 8490,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 31,
+      "fabric": "Raw Silk",
+      "pieces": "1 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "kaftaan",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/serafina-printed-raw-silk-kaftan/1.webp",
+        "/products/serafina-printed-raw-silk-kaftan/2.webp",
+        "/products/serafina-printed-raw-silk-kaftan/3.webp",
+        "/products/serafina-printed-raw-silk-kaftan/4.webp"
+      ],
+      "description": "A fluid, floor-skimming kaftan in raw silk with delicate thread work along the neckline. Designed to move with you — equal parts ease and occasion.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-085",
+      "name": "Serene Embroidered 3PC Lawn Dress",
+      "slug": "serene-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": 8490,
+      "rating": 4.5,
+      "reviews": 175,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/serene-embroidered-3pc-lawn-dress/1.webp",
+        "/products/serene-embroidered-3pc-lawn-dress/2.webp",
+        "/products/serene-embroidered-3pc-lawn-dress/3.webp",
+        "/products/serene-embroidered-3pc-lawn-dress/4.webp",
+        "/products/serene-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-086",
+      "name": "Shokh-e-Nazar Stitched 3PC Formal Organza Dress",
+      "slug": "shokh-e-nazar-stitched-3pc-formal-organza-dress",
+      "price": 9490,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 39,
+      "fabric": "Organza",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/shokh-e-nazar-stitched-3pc-formal-organza-dress/1.webp",
+        "/products/shokh-e-nazar-stitched-3pc-formal-organza-dress/2.webp",
+        "/products/shokh-e-nazar-stitched-3pc-formal-organza-dress/3.webp",
+        "/products/shokh-e-nazar-stitched-3pc-formal-organza-dress/4.webp",
+        "/products/shokh-e-nazar-stitched-3pc-formal-organza-dress/5.webp"
+      ],
+      "description": "An occasion piece in organza, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-087",
+      "name": "Showstopper Embroidered 3PC Lawn Dress",
+      "slug": "showstopper-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.7,
+      "reviews": 45,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/showstopper-embroidered-3pc-lawn-dress/1.webp",
+        "/products/showstopper-embroidered-3pc-lawn-dress/2.webp",
+        "/products/showstopper-embroidered-3pc-lawn-dress/3.webp",
+        "/products/showstopper-embroidered-3pc-lawn-dress/4.webp",
+        "/products/showstopper-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-088",
+      "name": "Sierra Embroidered 3PC Lawn Dress",
+      "slug": "sierra-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": 8490,
+      "rating": 4.7,
+      "reviews": 121,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/sierra-embroidered-3pc-lawn-dress/1.webp",
+        "/products/sierra-embroidered-3pc-lawn-dress/2.webp",
+        "/products/sierra-embroidered-3pc-lawn-dress/3.webp",
+        "/products/sierra-embroidered-3pc-lawn-dress/4.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": true,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-089",
+      "name": "Siren Embroidered 3PC Lawn Dress",
+      "slug": "siren-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": 7990,
+      "rating": 4.4,
+      "reviews": 102,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        },
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/siren-embroidered-3pc-lawn-dress/1.webp",
+        "/products/siren-embroidered-3pc-lawn-dress/2.webp",
+        "/products/siren-embroidered-3pc-lawn-dress/3.webp",
+        "/products/siren-embroidered-3pc-lawn-dress/4.webp",
+        "/products/siren-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-090",
+      "name": "Sky Khaddar Co-ord",
+      "slug": "sky-khaddar-co-ord",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 54,
+      "fabric": "Khaddar",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/sky-khaddar-co-ord/1.webp",
+        "/products/sky-khaddar-co-ord/2.webp",
+        "/products/sky-khaddar-co-ord/3.webp",
+        "/products/sky-khaddar-co-ord/4.webp",
+        "/products/sky-khaddar-co-ord/5.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-091",
+      "name": "Sky Stole",
+      "slug": "sky-stole",
+      "price": 2490,
+      "compareAt": null,
+      "rating": 4.7,
+      "reviews": 45,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/sky-stole/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-092",
+      "name": "Sofia Embroidered 2PC Lawn Dress",
+      "slug": "sofia-embroidered-2pc-lawn-dress",
+      "price": 5490,
+      "compareAt": null,
+      "rating": 4.6,
+      "reviews": 106,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/sofia-embroidered-2pc-lawn-dress/1.webp",
+        "/products/sofia-embroidered-2pc-lawn-dress/2.webp",
+        "/products/sofia-embroidered-2pc-lawn-dress/3.webp",
+        "/products/sofia-embroidered-2pc-lawn-dress/4.webp",
+        "/products/sofia-embroidered-2pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-093",
+      "name": "Solace Embroidered 2PC Dress",
+      "slug": "solace-embroidered-2pc-dress",
+      "price": 5490,
+      "compareAt": 6490,
+      "rating": 4.8,
+      "reviews": 120,
+      "fabric": "Premium Fabric",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "sale"
+      ],
+      "images": [
+        "/products/solace-embroidered-2pc-dress/1.webp",
+        "/products/solace-embroidered-2pc-dress/2.webp",
+        "/products/solace-embroidered-2pc-dress/3.webp",
+        "/products/solace-embroidered-2pc-dress/4.webp"
+      ],
+      "description": "An embroidered 2 piece in premium fabric, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-094",
+      "name": "Spring Embroidered coord Lawn Dress",
+      "slug": "spring-embroidered-coord-lawn-dress",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 79,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/spring-embroidered-coord-lawn-dress/1.webp",
+        "/products/spring-embroidered-coord-lawn-dress/2.webp",
+        "/products/spring-embroidered-coord-lawn-dress/3.webp",
+        "/products/spring-embroidered-coord-lawn-dress/4.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": true
+    },
+    {
+      "id": "lx-095",
+      "name": "Starlight Heringbone Co-ord",
+      "slug": "starlight-heringbone-co-ord",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 37,
+      "fabric": "Premium Fabric",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        },
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/starlight-heringbone-co-ord/1.webp",
+        "/products/starlight-heringbone-co-ord/2.webp",
+        "/products/starlight-heringbone-co-ord/3.webp",
+        "/products/starlight-heringbone-co-ord/4.webp"
+      ],
+      "description": "An embroidered 2 piece in premium fabric, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-096",
+      "name": "Strawberry Emb. Lawn 2PC Dress",
+      "slug": "strawberry-emb-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 81,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/strawberry-emb-lawn-2pc-dress/1.webp",
+        "/products/strawberry-emb-lawn-2pc-dress/2.webp",
+        "/products/strawberry-emb-lawn-2pc-dress/3.webp",
+        "/products/strawberry-emb-lawn-2pc-dress/4.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-097",
+      "name": "Sugarplum Herringbone Co-ord",
+      "slug": "sugarplum-herringbone-co-ord",
+      "price": 5990,
+      "compareAt": 7490,
+      "rating": 4.5,
+      "reviews": 89,
+      "fabric": "Premium Fabric",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "new-arrivals",
+        "sale"
+      ],
+      "images": [
+        "/products/sugarplum-herringbone-co-ord/1.webp",
+        "/products/sugarplum-herringbone-co-ord/2.webp",
+        "/products/sugarplum-herringbone-co-ord/3.webp",
+        "/products/sugarplum-herringbone-co-ord/4.webp",
+        "/products/sugarplum-herringbone-co-ord/5.webp"
+      ],
+      "description": "An embroidered 2 piece in premium fabric, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": true,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-098",
+      "name": "Sway Khaddar Co-ord",
+      "slug": "sway-khaddar-co-ord",
+      "price": 5990,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 59,
+      "fabric": "Khaddar",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "co-ord-sets",
+        "new-arrivals"
+      ],
+      "images": [
+        "/products/sway-khaddar-co-ord/1.webp",
+        "/products/sway-khaddar-co-ord/2.webp",
+        "/products/sway-khaddar-co-ord/3.webp",
+        "/products/sway-khaddar-co-ord/4.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": true,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-099",
+      "name": "Tabeer Chiffon 3PC Formal Dress",
+      "slug": "tabeer-chiffon-3pc-formal-dress",
+      "price": 9490,
+      "compareAt": null,
+      "rating": 4.8,
+      "reviews": 140,
+      "fabric": "Chiffon",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/tabeer-chiffon-3pc-formal-dress/1.webp",
+        "/products/tabeer-chiffon-3pc-formal-dress/2.webp",
+        "/products/tabeer-chiffon-3pc-formal-dress/3.webp",
+        "/products/tabeer-chiffon-3pc-formal-dress/4.webp",
+        "/products/tabeer-chiffon-3pc-formal-dress/5.webp"
+      ],
+      "description": "An occasion piece in chiffon, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-100",
+      "name": "Vintage Emb. Lawn 2PC Dress",
+      "slug": "vintage-emb-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": null,
+      "rating": 4.6,
+      "reviews": 58,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#EFE7D8"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/vintage-emb-lawn-2pc-dress/1.webp",
+        "/products/vintage-emb-lawn-2pc-dress/2.webp",
+        "/products/vintage-emb-lawn-2pc-dress/3.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": true
+    },
+    {
+      "id": "lx-101",
+      "name": "Viola Khaddar 3PC",
+      "slug": "viola-khaddar-3pc",
+      "price": 5990,
+      "compareAt": 6990,
+      "rating": 4.6,
+      "reviews": 36,
+      "fabric": "Khaddar",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        },
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        }
+      ],
+      "collections": [
+        "winters",
+        "pret-wear",
+        "luxe-pret-3pc",
+        "sale"
+      ],
+      "images": [
+        "/products/viola-khaddar-3pc/1.webp",
+        "/products/viola-khaddar-3pc/2.webp",
+        "/products/viola-khaddar-3pc/3.webp",
+        "/products/viola-khaddar-3pc/4.webp",
+        "/products/viola-khaddar-3pc/5.webp"
+      ],
+      "description": "Warm khaddar tailored into a clean, wearable silhouette with fine embroidery at the neckline and cuffs. Your winter uniform, elevated.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": true,
+      "lowStock": false
+    },
+    {
+      "id": "lx-102",
+      "name": "Violet Dusk Lawn 2PC Dress",
+      "slug": "violet-dusk-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": null,
+      "rating": 4.6,
+      "reviews": 118,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Ink",
+          "hex": "#23211F"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets"
+      ],
+      "images": [
+        "/products/violet-dusk-lawn-2pc-dress/1.webp",
+        "/products/violet-dusk-lawn-2pc-dress/2.webp",
+        "/products/violet-dusk-lawn-2pc-dress/3.webp",
+        "/products/violet-dusk-lawn-2pc-dress/4.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-103",
+      "name": "Violet Stole",
+      "slug": "violet-stole",
+      "price": 2490,
+      "compareAt": null,
+      "rating": 4.9,
+      "reviews": 139,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/violet-stole/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-104",
+      "name": "Waqt Dupatta",
+      "slug": "waqt-dupatta",
+      "price": 2990,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 145,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "orhni"
+      ],
+      "images": [
+        "/products/waqt-dupatta/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-105",
+      "name": "Whimsical Stole",
+      "slug": "whimsical-stole",
+      "price": 2490,
+      "compareAt": 3490,
+      "rating": 4.7,
+      "reviews": 79,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "orhni",
+        "sale"
+      ],
+      "images": [
+        "/products/whimsical-stole/1.webp"
+      ],
+      "description": "A feather-light finishing layer in premium fabric, edged with a hand-finished border. Drapes beautifully over a plain kurta or an evening silhouette.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-106",
+      "name": "Zebaish Raw Silk Formal Stitched Dress",
+      "slug": "zebaish-raw-silk-formal-stitched-dress",
+      "price": 9490,
+      "compareAt": null,
+      "rating": 4.6,
+      "reviews": 144,
+      "fabric": "Raw Silk",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/zebaish-raw-silk-formal-stitched-dress/1.webp",
+        "/products/zebaish-raw-silk-formal-stitched-dress/2.webp",
+        "/products/zebaish-raw-silk-formal-stitched-dress/3.webp",
+        "/products/zebaish-raw-silk-formal-stitched-dress/4.webp",
+        "/products/zebaish-raw-silk-formal-stitched-dress/5.webp"
+      ],
+      "description": "An occasion piece in raw silk, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-107",
+      "name": "Zebra Tote Bag",
+      "slug": "zebra-tote-bag",
+      "price": 3990,
+      "compareAt": null,
+      "rating": 4.4,
+      "reviews": 32,
+      "fabric": "Premium Fabric",
+      "pieces": "Accessory",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "handbags"
+      ],
+      "images": [
+        "/products/zebra-tote-bag/1.webp",
+        "/products/zebra-tote-bag/2.webp",
+        "/products/zebra-tote-bag/3.webp"
+      ],
+      "description": "A structured everyday companion, cut from textured canvas and finished with our signature hardware. Roomy enough for the day, refined enough for the evening.",
+      "sizes": [
+        "One Size"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-108",
+      "name": "Zeenat RawSilk Formal Dress",
+      "slug": "zeenat-rawsilk-formal-dress",
+      "price": 9490,
+      "compareAt": null,
+      "rating": 4.5,
+      "reviews": 129,
+      "fabric": "Raw Silk",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#C97A66"
+        },
+        {
+          "name": "Camel",
+          "hex": "#B78D62"
+        }
+      ],
+      "collections": [
+        "festive-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/zeenat-rawsilk-formal-dress/1.webp",
+        "/products/zeenat-rawsilk-formal-dress/2.webp",
+        "/products/zeenat-rawsilk-formal-dress/3.webp",
+        "/products/zeenat-rawsilk-formal-dress/4.webp",
+        "/products/zeenat-rawsilk-formal-dress/5.webp"
+      ],
+      "description": "An occasion piece in raw silk, worked with tonal embroidery and a softly structured silhouette. Made to be photographed, made to be kept.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": true,
+      "lowStock": false
+    },
+    {
+      "id": "lx-109",
+      "name": "Zephyr Embroidered Lawn 2PC Dress",
+      "slug": "zephyr-embroidered-lawn-2pc-dress",
+      "price": 5490,
+      "compareAt": 6990,
+      "rating": 4.4,
+      "reviews": 32,
+      "fabric": "Embroidered Lawn",
+      "pieces": "2 Piece",
+      "colors": [
+        {
+          "name": "Dusk",
+          "hex": "#7C6E86"
+        },
+        {
+          "name": "Oxblood",
+          "hex": "#6E1F2A"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "co-ord-sets",
+        "sale"
+      ],
+      "images": [
+        "/products/zephyr-embroidered-lawn-2pc-dress/1.webp",
+        "/products/zephyr-embroidered-lawn-2pc-dress/2.webp",
+        "/products/zephyr-embroidered-lawn-2pc-dress/3.webp",
+        "/products/zephyr-embroidered-lawn-2pc-dress/4.webp",
+        "/products/zephyr-embroidered-lawn-2pc-dress/5.webp"
+      ],
+      "description": "An embroidered 2 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": true,
+      "designersChoice": false,
+      "lowStock": false
+    },
+    {
+      "id": "lx-110",
+      "name": "Zircon Embroidered 3PC Lawn Dress",
+      "slug": "zircon-embroidered-3pc-lawn-dress",
+      "price": 6990,
+      "compareAt": null,
+      "rating": 4.4,
+      "reviews": 76,
+      "fabric": "Embroidered Lawn",
+      "pieces": "3 Piece",
+      "colors": [
+        {
+          "name": "Rosewood",
+          "hex": "#A2565A"
+        },
+        {
+          "name": "Sage",
+          "hex": "#8C9276"
+        }
+      ],
+      "collections": [
+        "pret-wear",
+        "luxe-pret-3pc"
+      ],
+      "images": [
+        "/products/zircon-embroidered-3pc-lawn-dress/1.webp",
+        "/products/zircon-embroidered-3pc-lawn-dress/2.webp",
+        "/products/zircon-embroidered-3pc-lawn-dress/3.webp",
+        "/products/zircon-embroidered-3pc-lawn-dress/4.webp",
+        "/products/zircon-embroidered-3pc-lawn-dress/5.webp"
+      ],
+      "description": "An embroidered 3 piece in embroidered lawn, cut for an easy, flattering line. Finished by hand and designed to layer through the season.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "newArrival": false,
+      "bestSeller": false,
+      "designersChoice": false,
+      "lowStock": false
+    }
+  ],
+  "banners": [
+    "/banners/banner-1.webp",
+    "/banners/banner-2.webp"
+  ],
+  "categoryTiles": {
+    "winters": "/products/berry-khaddar-co-ord/1.webp",
+    "luxe-pret-3pc": "/products/ballerina-embroidered-3pc-lawn-dress/1.webp",
+    "co-ord-sets": "/products/berry-khaddar-co-ord/1.webp",
+    "festive-wear": "/products/aaliya-rawsilk-3pc-formal-dress/1.webp",
+    "kaftaan": "/products/gul-e-lala-kaftaan/1.webp",
+    "orhni": "/products/blue-stole/1.webp",
+    "handbags": "/products/brown-petal-handbag/1.webp"
+  }
+}
