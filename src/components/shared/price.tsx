@@ -1,14 +1,18 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useSyncExternalStore, type ReactNode } from "react";
 import { getCurrency, formatMoney } from "@/lib/currency";
 import { usePrefs } from "@/lib/store";
 import { cn } from "@/lib/utils";
 
+const emptySubscribe = () => () => {};
+
 export function useHydrated() {
-  const [hydrated, setHydrated] = useState(false);
-  useEffect(() => setHydrated(true), []);
-  return hydrated;
+  return useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false,
+  );
 }
 
 export function useMoney() {

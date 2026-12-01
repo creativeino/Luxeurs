@@ -3,8 +3,8 @@
 import * as React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { AnimatePresence, motion } from "framer-motion";
-import { Heart, Plus } from "lucide-react";
+import { motion } from "framer-motion";
+import { Check, Heart, ShoppingBag } from "lucide-react";
 import { toast } from "sonner";
 import { Price } from "@/components/shared/price";
 import { Rating } from "@/components/shared/rating";
@@ -23,8 +23,13 @@ export function ProductCard({
   className?: string;
   featured?: boolean;
 }) {
-  const [quickOpen, setQuickOpen] = React.useState(false);
+  const [adding, setAdding] = React.useState(false);
+  const [justAdded, setJustAdded] = React.useState(false);
   const add = useCart((s) => s.add);
+  const items = useCart((s) => s.items);
+  const inBagQty = items
+    .filter((i) => i.slug === product.slug)
+    .reduce((sum, i) => sum + i.qty, 0);
   const setCartOpen = useUI((s) => s.setCartOpen);
   const toggleWish = useWishlist((s) => s.toggle);
   const wishlist = useWishlist((s) => s.slugs);
@@ -34,10 +39,16 @@ export function ProductCard({
   const second = product.images[1];
 
   function quickAdd(size: string) {
-    add(product, size);
-    setQuickOpen(false);
-    setCartOpen(true);
-    toast.success("Added to your bag", { description: `${product.name} · ${size}` });
+    if (adding) return;
+    setAdding(true);
+    setTimeout(() => {
+      add(product, size);
+      setAdding(false);
+      setJustAdded(true);
+      setCartOpen(true);
+      toast.success("Added to your bag", { description: `${product.name} · ${size}` });
+      setTimeout(() => setJustAdded(false), 1200);
+    }, 850);
   }
 
   return (
@@ -112,39 +123,70 @@ export function ProductCard({
           <Heart className={cn("size-4", wished && "fill-oxblood text-oxblood")} strokeWidth={1.4} />
         </button>
 
-        {/* Desktop quick add */}
-        <div className="absolute inset-x-0 bottom-0 z-20 hidden translate-y-full transition-transform duration-300 group-hover:translate-y-0 md:block">
-          <AnimatePresence initial={false}>
-            {quickOpen && (
-              <motion.div
-                initial={{ opacity: 0, height: 0 }}
-                animate={{ opacity: 1, height: "auto" }}
-                exit={{ opacity: 0, height: 0 }}
-                transition={{ duration: 0.25 }}
-                className="overflow-hidden bg-paper/95 backdrop-blur-md"
-              >
-                <div className="flex flex-wrap items-center justify-center gap-1.5 px-3 py-3">
-                  {product.sizes.map((size) => (
-                    <button
-                      key={size}
-                      type="button"
-                      onClick={() => quickAdd(size)}
-                      className="min-w-9 border border-ink/20 bg-paper px-2 py-1.5 text-[10px] uppercase tracking-[0.1em] text-ink transition-colors hover:border-oxblood hover:bg-oxblood hover:text-paper"
-                    >
-                      {size}
-                    </button>
-                  ))}
-                </div>
-              </motion.div>
-            )}
-          </AnimatePresence>
+        {/* Desktop add to bag */}
+        <div
+          className={cn(
+            "pointer-events-none absolute inset-x-0 bottom-4 z-20 hidden justify-center transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] md:flex",
+            adding || justAdded
+              ? "pointer-events-auto translate-y-0 opacity-100"
+              : "translate-y-3 opacity-0 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100",
+          )}
+        >
           <button
             type="button"
-            onClick={() => setQuickOpen((v) => !v)}
-            className="flex w-full items-center justify-center gap-2 bg-paper/95 py-3 text-[9px] uppercase tracking-[0.22em] text-ink backdrop-blur-md transition-colors hover:bg-ink hover:text-paper"
+            disabled={adding}
+            onClick={() => quickAdd(product.sizes.includes("M") ? "M" : product.sizes[0])}
+            className={cn(
+              "relative flex items-center gap-2 overflow-hidden rounded-full px-5 py-2.5 text-[10px] uppercase tracking-[0.2em] shadow-[0_10px_25px_-8px_rgba(20,17,15,0.28)] backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_28px_-8px_rgba(122,28,36,0.35)]",
+              justAdded
+                ? "bg-oxblood text-paper"
+                : adding
+                  ? "bg-paper/95 text-paper"
+                  : "bg-paper/95 text-ink hover:bg-oxblood hover:text-paper",
+            )}
           >
-            {quickOpen ? "Select a size" : "Quick add"}
-            <Plus className={cn("size-3 transition-transform", quickOpen && "rotate-45")} />
+            {adding && (
+              <motion.div
+                aria-hidden
+                initial={{ y: "100%" }}
+                animate={{ y: "0%" }}
+                transition={{ duration: 0.85, ease: "easeInOut" }}
+                className="pointer-events-none absolute inset-0 bg-oxblood/90"
+              >
+                <motion.svg
+                  viewBox="0 0 200 12"
+                  preserveAspectRatio="none"
+                  animate={{ x: ["0%", "-50%"] }}
+                  transition={{ duration: 0.55, repeat: Infinity, ease: "linear" }}
+                  className="absolute -top-2.5 left-0 h-3 w-[200%] fill-oxblood/90"
+                >
+                  <path d="M0 6 Q 25 0, 50 6 T 100 6 T 150 6 T 200 6 L 200 12 L 0 12 Z" />
+                </motion.svg>
+              </motion.div>
+            )}
+            <span className="relative z-10 flex items-center gap-2">
+              {justAdded ? (
+                <>
+                  <Check className="size-3.5" strokeWidth={1.8} />
+                  Added
+                </>
+              ) : adding ? (
+                <>
+                  <ShoppingBag className="size-3.5 animate-pulse" strokeWidth={1.5} />
+                  Adding...
+                </>
+              ) : inBagQty > 0 ? (
+                <>
+                  <ShoppingBag className="size-3.5" strokeWidth={1.5} />
+                  In bag · {inBagQty} (+1)
+                </>
+              ) : (
+                <>
+                  <ShoppingBag className="size-3.5" strokeWidth={1.5} />
+                  Add to bag
+                </>
+              )}
+            </span>
           </button>
         </div>
       </div>

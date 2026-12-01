@@ -9,7 +9,7 @@ export default function NotFound() {
         This piece has moved on.
       </h1>
       <p className="mt-3 max-w-sm text-sm text-stone">
-        The page you were looking for isn't here. Let's find something better.
+        The page you were looking for isn&apos;t here. Let&apos;s find something better.
       </p>
       <Button asChild className="mt-7">
         <Link href="/collections/new-arrivals">Shop new arrivals</Link>

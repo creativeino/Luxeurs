@@ -6,8 +6,8 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight, Check, Mail, MapPin, Package, Truck } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { useMoney } from "@/components/shared/price";
-import { lastOrderId, loadOrder, type Order } from "@/lib/order";
+import { useHydrated, useMoney } from "@/components/shared/price";
+import { lastOrderId, loadOrder } from "@/lib/order";
 
 const paymentLabels: Record<string, string> = {
   cod: "Cash on delivery",
@@ -16,23 +16,19 @@ const paymentLabels: Record<string, string> = {
 };
 
 export function OrderSuccess({ orderId }: { orderId: string }) {
-  const [order, setOrder] = React.useState<Order | null>(null);
-  const [ready, setReady] = React.useState(false);
+  const hydrated = useHydrated();
   const money = useMoney();
 
-  React.useEffect(() => {
-    const id = orderId || lastOrderId();
-    if (id) setOrder(loadOrder(id));
-    setReady(true);
-  }, [orderId]);
-
-  if (!ready) {
+  if (!hydrated) {
     return (
       <div className="wrap py-20">
         <div className="mx-auto h-72 max-w-3xl animate-pulse bg-cream/70" />
       </div>
     );
   }
+
+  const id = orderId || lastOrderId();
+  const order = id ? loadOrder(id) : null;
 
   const estimated = new Date();
   estimated.setDate(estimated.getDate() + (order?.shipping === "express" ? 2 : 5));

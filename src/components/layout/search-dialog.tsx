@@ -26,10 +26,6 @@ export function SearchDialog({
   const [query, setQuery] = React.useState("");
   const router = useRouter();
 
-  React.useEffect(() => {
-    if (!open) setQuery("");
-  }, [open]);
-
   const q = query.trim().toLowerCase();
   const results = q
     ? index
@@ -47,7 +43,13 @@ export function SearchDialog({
   }
 
   return (
-    <Dialog open={open} onOpenChange={setOpen}>
+    <Dialog
+      open={open}
+      onOpenChange={(next) => {
+        if (!next) setQuery("");
+        setOpen(next);
+      }}
+    >
       <DialogContent
         showClose={false}
         className="top-[10vh] max-w-3xl translate-y-0 overflow-hidden p-0"
