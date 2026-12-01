@@ -7,8 +7,8 @@ import gsap from "gsap";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-const COLS = 10;
-const ROWS = 7;
+const COLS = 6;
+const ROWS = 4;
 
 export function HomeHero({ images }: { images: string[] }) {
   const root = useRef<HTMLElement>(null);
@@ -16,13 +16,16 @@ export function HomeHero({ images }: { images: string[] }) {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      gsap.fromTo(".hero-img", { scale: 1.2 }, { scale: 1, duration: 2.8, ease: "power2.out" });
+      gsap.fromTo(".hero-img", { scale: 1.15 }, { scale: 1, duration: 2.4, ease: "power2.out" });
       gsap.to(".px-cell", {
         opacity: 0,
-        duration: 0.55,
+        duration: 0.5,
         ease: "power2.inOut",
-        stagger: { each: 0.03, from: "random" },
-        delay: 0.15,
+        stagger: { each: 0.035, from: "random" },
+        delay: 0.1,
+        onComplete: () => {
+          gsap.set(".hero-grid", { display: "none" });
+        },
       });
       gsap.from(".hero-rail", { y: -18, opacity: 0, duration: 0.8, delay: 0.45 });
       gsap.from(".hero-line", {
@@ -41,34 +44,23 @@ export function HomeHero({ images }: { images: string[] }) {
 
   return (
     <section ref={root} className="relative isolate flex h-[100svh] min-h-[660px] flex-col overflow-hidden bg-ink text-paper">
-      <div className="hero-img absolute inset-0">
+      <div className="hero-img absolute inset-0 will-change-transform">
         <Image src={image} alt="Luxeurs Winter 26 campaign" fill priority sizes="100vw" className="object-cover object-[50%_26%]" />
       </div>
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 z-[5] grid"
+        className="hero-grid pointer-events-none absolute inset-0 z-[5] grid"
         style={{
           gridTemplateColumns: `repeat(${COLS}, 1fr)`,
           gridTemplateRows: `repeat(${ROWS}, 1fr)`,
         }}
       >
-        {Array.from({ length: COLS * ROWS }).map((_, i) => {
-          const col = i % COLS;
-          const row = Math.floor(i / COLS);
-          return (
-            <div
-              key={i}
-              className="px-cell"
-              style={{
-                backgroundImage: `url(${image})`,
-                backgroundSize: `${COLS * 100}% ${ROWS * 100}%`,
-                backgroundPosition: `${(col / (COLS - 1)) * 100}% ${(row / (ROWS - 1)) * 100}%`,
-                filter: "blur(7px) brightness(0.7)",
-                transform: "scale(1.02)",
-              }}
-            />
-          );
-        })}
+        {Array.from({ length: COLS * ROWS }).map((_, i) => (
+          <div
+            key={i}
+            className="px-cell bg-ink/80 backdrop-blur-sm will-change-[opacity]"
+          />
+        ))}
       </div>
       <div className="pointer-events-none absolute inset-0 z-[6] bg-gradient-to-t from-ink via-ink/35 to-ink/10" />
       <div className="pointer-events-none absolute inset-0 z-[6] bg-gradient-to-r from-ink/70 via-ink/10 to-transparent" />
