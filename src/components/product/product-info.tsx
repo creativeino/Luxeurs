@@ -28,7 +28,7 @@ import {
 import { Price, useMoney } from "@/components/shared/price";
 import { Rating } from "@/components/shared/rating";
 import { QtyStepper } from "@/components/shared/qty-stepper";
-import { discountPercent, type Product } from "@/lib/catalog";
+import { type Product } from "@/lib/catalog";
 import { collections } from "@/lib/collections";
 import { useCart, useUI, useWishlist } from "@/lib/store";
 import { cn } from "@/lib/utils";
@@ -54,7 +54,6 @@ export function ProductInfo({ product }: { product: Product }) {
   const money = useMoney();
 
   const collection = collections[product.collections[0]] ?? collections["pret-wear"];
-  const discount = discountPercent(product);
   const savings = product.compareAt ? product.compareAt - product.price : 0;
 
   function addToBag() {

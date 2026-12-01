@@ -9,7 +9,6 @@ import { Price, useHydrated } from "@/components/shared/price";
 import { QtyStepper } from "@/components/shared/qty-stepper";
 import { cartCount, cartSubtotal, useCart, useUI } from "@/lib/store";
 import { site } from "@/lib/collections";
-import { formatPKR } from "@/lib/currency";
 
 export function CartSheet() {
   const open = useUI((s) => s.cartOpen);
@@ -38,7 +37,7 @@ export function CartSheet() {
             </div>
           </div>
 
-          {items.length === 0 ? (
+          {!hydrated || items.length === 0 ? (
             <div className="flex flex-1 flex-col items-center justify-center px-8 text-center">
               <div className="flex size-16 items-center justify-center rounded-full border border-border">
                 <span className="font-display text-2xl text-oxblood">L</span>
@@ -67,7 +66,7 @@ export function CartSheet() {
                   <Truck className="size-3.5 text-oxblood" strokeWidth={1.5} />
                   {remaining > 0 ? (
                     <span>
-                      {formatPKR(remaining)} away from complimentary delivery
+                      <Price amount={remaining} /> away from complimentary delivery
                     </span>
                   ) : (
                     <span className="text-oxblood">Complimentary delivery unlocked</span>
